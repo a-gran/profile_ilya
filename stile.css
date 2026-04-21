@@ -1,0 +1,14 @@
+body {
+     background-color: turquoise;
+}
+p {
+    font-size: 30px;
+}
+.main {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+a {
+    font-size: 35px;
+}
